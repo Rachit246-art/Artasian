@@ -72,9 +72,44 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('touchstart', attemptPlay, { once: true, passive: true });
   }
 
+  // 2b. Hero Banner Auto-Sliding Carousel & Parallax Effect
+  const heroSliderWrap = document.querySelector('[data-hero-slider]');
+  const heroSlides = document.querySelectorAll('[data-hero-slider] .art-hero-slide');
+  if (heroSlides.length > 1) {
+    let heroIdx = 0;
+    setInterval(() => {
+      heroSlides[heroIdx].classList.remove('is-active');
+      heroIdx = (heroIdx + 1) % heroSlides.length;
+      heroSlides[heroIdx].classList.add('is-active');
+    }, 4500);
+  }
+
+  if (heroSliderWrap) {
+    const heroSection = document.getElementById('hero-video');
+    let ticking = false;
+
+    const updateHeroParallax = () => {
+      const scrollY = window.scrollY || window.pageYOffset || 0;
+      const maxH = heroSection ? heroSection.offsetHeight : window.innerHeight;
+      if (scrollY <= maxH) {
+        const speed = window.innerWidth <= 768 ? 0.18 : 0.35;
+        heroSliderWrap.style.transform = `translate3d(0, ${Math.round(scrollY * speed)}px, 0)`;
+      }
+      ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateHeroParallax);
+        ticking = true;
+      }
+    }, { passive: true });
+  }
+
   // 3. Featured Projects Sliding Carousel (#featured-slider)
   const featuredSlider = document.getElementById('featured-slider');
   const featuredDashes = document.querySelectorAll('#featured-dashes .art-dash');
+  const featuredGauge = document.getElementById('featured-gauge-num') || document.querySelector('#featured-projects .art-gauge__badge');
   if (featuredSlider && featuredDashes.length > 0) {
     const slides = featuredSlider.querySelectorAll('.art-project-slide');
     let currentSlide = 0;
@@ -99,6 +134,10 @@ document.addEventListener('DOMContentLoaded', () => {
           dash.classList.remove('is-active');
         }
       });
+
+      if (featuredGauge) {
+        featuredGauge.textContent = String(currentSlide + 1).padStart(2, '0');
+      }
     }
 
     featuredDashes.forEach((dash) => {

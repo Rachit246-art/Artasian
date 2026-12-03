@@ -19,7 +19,7 @@
 <body class="bg-white">
 
   <!-- Header -->
-  <header class="fixed inset-x-0 top-0 w-full header z-100 md:z-40">
+  <header class="fixed inset-x-0 top-0 w-full header header--strip z-100 md:z-40">
     <div class="relative z-30 flex flex-wrap items-center justify-between header__inner">
       <a class="inline-block header__logo" href="index.html" title="Artasian – Home">
         <img class="header__logo-img header__logo--white" src="assets/img/artasian-logo-white.png" alt="Artasian" height="48">
@@ -140,12 +140,11 @@
       
       <!-- Hero Video Section -->
       <section class="c-hero c-hero--home flex items-center justify-center relative w-full overflow-hidden bg-black" id="hero-video">
-        <div id="wrap-iframe" class="c-hero__desktop-video">
-          <video autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/img/projects/superbloom.jpg" title="Artasian Architecture Hero Video">
-            <source src="assets/video/hero-video.mp4" type="video/mp4">
-          </video>
+        <div id="wrap-iframe" class="c-hero__desktop-video art-hero-slider" data-hero-slider>
+          <img src="assets/img/hero section/banner1.png" alt="Artasian Construction, Architecture, Landscaping &amp; Interiors" class="art-hero-slide is-active">
+          <img src="assets/img/hero section/banner2.png" alt="Artasian Luxury Architecture &amp; Interiors" class="art-hero-slide">
+          <img src="assets/img/hero section/banner3.png" alt="Artasian Landscaping &amp; Turnkey Renovation" class="art-hero-slide">
         </div>
-        <div class="c-hero__overlay"></div>
 
         <!-- Elegant Scroll Down Indicator -->
         <a href="#about-artasian" class="art-hero__scroll" aria-label="Scroll to discover Artasian">
@@ -296,7 +295,7 @@
           <div class="art-about__image-col">
             <div class="art-about__frame">
               <div class="art-about__img-wrapper">
-                <img class="art-about__img" src="assets/img/projects/mountbatten-house.jpg" alt="Designing Experiences Beyond Spaces - Rambagh Heritage Estate, Jaipur" loading="lazy">
+                <img class="art-about__img" src="assets/img/projects/mountbatten-house.jpg" alt="Designing Experiences Beyond Spaces - The Banyan Courtyard Residence, Jaipur" loading="lazy">
                 <div class="art-about__img-overlay"></div>
                 
                 <!-- Floating Award Badge -->
@@ -311,7 +310,7 @@
                 <!-- Floating Bottom Project Badge -->
                 <div class="art-about__caption-badge">
                   <span class="art-badge-dot"></span>
-                  <span>Rambagh Heritage Estate &bull; Jaipur, India</span>
+                  <span>The Banyan Courtyard Residence &bull; Bangalore, India</span>
                 </div>
               </div>
 
@@ -502,11 +501,11 @@
 
         <div class="art-featured__wrapper">
           
-          <!-- Left Step / Pagination Gauge (02 Marker) -->
+          <!-- Left Step / Pagination Gauge -->
           <div class="art-featured__gauge">
             <span class="art-gauge__dot art-gauge__dot--top"></span>
             <span class="art-gauge__line"></span>
-            <div class="art-gauge__badge">02</div>
+            <div class="art-gauge__badge" id="featured-gauge-num">01</div>
             <span class="art-gauge__line"></span>
             <span class="art-gauge__dot art-gauge__dot--bottom"></span>
           </div>
@@ -537,39 +536,39 @@
           <div class="art-featured__card-col">
             <div class="art-project-slider" id="featured-slider">
               
-              <!-- Slide 1: Rambagh Heritage Estate (Residential) -->
+              <!-- Slide 1: The Banyan Courtyard Residence (Residential) -->
               <div class="art-project-slide is-active" data-index="0">
-                <img src="assets/img/projects/mountbatten-house.jpg" alt="Rambagh Heritage Estate - Artasian Luxury Residential Landscape" class="art-project-preview-img">
+                <img src="assets/img/projects/mountbatten-house.jpg" alt="The Banyan Courtyard Residence - Artasian Luxury Residential Landscape" class="art-project-preview-img">
                 <div class="art-project-slide__info">
                   <span class="art-project-slide__cat">Residential</span>
-                  <h4 class="art-project-slide__title">Rambagh Heritage Estate</h4>
+                  <h4 class="art-project-slide__title">The Banyan Courtyard Residence</h4>
                 </div>
               </div>
 
-              <!-- Slide 2: Sabarmati Riverfront (Commercial) -->
+              <!-- Slide 2: Orion Tech Pavilion (Commercial) -->
               <div class="art-project-slide" data-index="1">
-                <img src="assets/img/projects/72-upper-ground.jpg" alt="Sabarmati Riverfront - Ahmedabad Urban Waterfront" class="art-project-preview-img">
+                <img src="assets/img/projects/72-upper-ground.jpg" alt="Orion Tech Pavilion - Whitefield, Bangalore" class="art-project-preview-img">
                 <div class="art-project-slide__info">
                   <span class="art-project-slide__cat">Commercial</span>
-                  <h4 class="art-project-slide__title">Sabarmati Riverfront</h4>
+                  <h4 class="art-project-slide__title">Orion Tech Pavilion</h4>
                 </div>
               </div>
 
-              <!-- Slide 3: Alleppey Backwaters (Hospitality & Waterfront) -->
+              <!-- Slide 3: Verandah Sky Residences (Hospitality & Waterfront) -->
               <div class="art-project-slide" data-index="2">
-                <img src="assets/img/projects/reef-keppel-bay.jpg" alt="Alleppey Backwaters - Alleppey Backwaters, Kerala" class="art-project-preview-img">
+                <img src="assets/img/projects/reef-keppel-bay.jpg" alt="Verandah Sky Residences - Verandah Sky Residences, Kerala" class="art-project-preview-img">
                 <div class="art-project-slide__info">
                   <span class="art-project-slide__cat">Hospitality</span>
-                  <h4 class="art-project-slide__title">Alleppey Backwaters</h4>
+                  <h4 class="art-project-slide__title">Verandah Sky Residences</h4>
                 </div>
               </div>
 
-              <!-- Slide 4: Lotus Sanctuary (Botanical Landmark) -->
+              <!-- Slide 4: One BKC Atria (Botanical Landmark) -->
               <div class="art-project-slide" data-index="3">
-                <img src="assets/img/projects/gardens-by-the-bay.jpg" alt="Lotus Sanctuary - Lotus Sanctuary & Gardens, New Delhi" class="art-project-preview-img">
+                <img src="assets/img/projects/gardens-by-the-bay.jpg" alt="One BKC Atria - One BKC Atria, New Delhi" class="art-project-preview-img">
                 <div class="art-project-slide__info">
                   <span class="art-project-slide__cat">Urban Landmark</span>
-                  <h4 class="art-project-slide__title">Lotus Sanctuary</h4>
+                  <h4 class="art-project-slide__title">One BKC Atria</h4>
                 </div>
               </div>
 
@@ -708,15 +707,15 @@
           <!-- Dynamic Masonry / Bento Grid -->
           <div class="art-gallery__grid" data-aos="fade-up" data-aos-delay="100">
             
-            <!-- Item 1: Lotus Sanctuary -->
+            <!-- Item 1: One BKC Atria -->
             <div class="art-gallery__item" data-category="urban">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/gardens-by-the-bay.jpg" alt="Lotus Sanctuary - New Delhi Botanical Architecture" loading="lazy">
+                <img src="assets/img/projects/gardens-by-the-bay.jpg" alt="One BKC Atria - Bandra-Kurla Complex, Mumbai" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Urban Landmark</span>
-                    <h3 class="art-gallery__item-title">Lotus Sanctuary</h3>
-                    <p class="art-gallery__item-location">Kerala, India &bull; 54 Hectares</p>
+                    <h3 class="art-gallery__item-title">One BKC Atria</h3>
+                    <p class="art-gallery__item-location">Mumbai, India &bull; 54 Hectares</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
                     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
@@ -725,14 +724,14 @@
               </div>
             </div>
 
-            <!-- Item 2: Rambagh Heritage Estate -->
+            <!-- Item 2: The Banyan Courtyard Residence -->
             <div class="art-gallery__item" data-category="residential">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/mountbatten-house.jpg" alt="Rambagh Heritage Estate - Luxury Residential Estate" loading="lazy">
+                <img src="assets/img/projects/mountbatten-house.jpg" alt="The Banyan Courtyard Residence - Luxury Residential Estate" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Residential</span>
-                    <h3 class="art-gallery__item-title">Rambagh Heritage Estate</h3>
+                    <h3 class="art-gallery__item-title">The Banyan Courtyard Residence</h3>
                     <p class="art-gallery__item-location">Basingstoke, UK</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
@@ -742,15 +741,15 @@
               </div>
             </div>
 
-            <!-- Item 3: Alleppey Backwaters -->
+            <!-- Item 3: Verandah Sky Residences -->
             <div class="art-gallery__item" data-category="waterfront">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/reef-keppel-bay.jpg" alt="Alleppey Backwaters - Backwaters Sanctuary, Kerala" loading="lazy">
+                <img src="assets/img/projects/reef-keppel-bay.jpg" alt="Verandah Sky Residences - Worli, Mumbai" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Waterfront</span>
-                    <h3 class="art-gallery__item-title">Alleppey Backwaters</h3>
-                    <p class="art-gallery__item-location">Alappuzha, Kerala, India</p>
+                    <h3 class="art-gallery__item-title">Verandah Sky Residences</h3>
+                    <p class="art-gallery__item-location">Worli, Mumbai</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
                     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
@@ -759,15 +758,15 @@
               </div>
             </div>
 
-            <!-- Item 4: Sabarmati Riverfront -->
+            <!-- Item 4: Orion Tech Pavilion -->
             <div class="art-gallery__item" data-category="commercial">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/72-upper-ground.jpg" alt="Sabarmati Riverfront - Sabarmati Riverfront Promenade, Ahmedabad" loading="lazy">
+                <img src="assets/img/projects/72-upper-ground.jpg" alt="Orion Tech Pavilion - Orion Tech Pavilion, Whitefield, Bangalore" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Commercial</span>
-                    <h3 class="art-gallery__item-title">Sabarmati Riverfront</h3>
-                    <p class="art-gallery__item-location">Sabarmati, Ahmedabad, India</p>
+                    <h3 class="art-gallery__item-title">Orion Tech Pavilion</h3>
+                    <p class="art-gallery__item-location">Whitefield, Bangalore</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
                     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
@@ -776,14 +775,14 @@
               </div>
             </div>
 
-            <!-- Item 5: Worli Seafront -->
+            <!-- Item 5: Malabar Hill Terraces -->
             <div class="art-gallery__item" data-category="commercial">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/barangaroo.jpg" alt="Worli Seafront - Mumbai Coastal Public Realm" loading="lazy">
+                <img src="assets/img/projects/barangaroo.jpg" alt="Malabar Hill Terraces - Malabar Hill, Mumbai" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Public Realm</span>
-                    <h3 class="art-gallery__item-title">Worli Seafront</h3>
+                    <h3 class="art-gallery__item-title">Malabar Hill Terraces</h3>
                     <p class="art-gallery__item-location">Mumbai, Maharashtra</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
@@ -796,11 +795,11 @@
             <!-- Item 6: Chelsea Flower Show -->
             <div class="art-gallery__item" data-category="residential">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/chelsea-2021.jpg" alt="Amrit Udyan Pavilion - New Delhi Heritage Exhibition" loading="lazy">
+                <img src="assets/img/projects/chelsea-2021.jpg" alt="Lutyens Glass Conservatory - Jor Bagh, New Delhi" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Show Garden</span>
-                    <h3 class="art-gallery__item-title">Amrit Udyan Pavilion</h3>
+                    <h3 class="art-gallery__item-title">Lutyens Glass Conservatory</h3>
                     <p class="art-gallery__item-location">Rashtrapati Bhavan, New Delhi</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
@@ -810,10 +809,10 @@
               </div>
             </div>
 
-            <!-- Item 7: Valley of Flowers -->
+            <!-- Item 7: Vasant Vihar Courtyard Villa -->
             <div class="art-gallery__item" data-category="urban">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/superbloom.jpg" alt="Valley of Flowers - Himalayan Wildflower Sanctuary" loading="lazy">
+                <img src="assets/img/projects/superbloom.jpg" alt="Vasant Vihar Courtyard Villa - Vasant Vihar, New Delhi" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Heritage & Biodiversity</span>
@@ -827,14 +826,14 @@
               </div>
             </div>
 
-            <!-- Item 8: Lalbagh Botanical Masterplan -->
+            <!-- Item 8: Sadashivanagar Timber House -->
             <div class="art-gallery__item" data-category="residential">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/bristol-zoo.jpg" alt="Lalbagh Botanical Masterplan - Botanical Residential Masterplan" loading="lazy">
+                <img src="assets/img/projects/bristol-zoo.jpg" alt="Sadashivanagar Timber House - Botanical Residential Masterplan" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Botanical Conservation</span>
-                    <h3 class="art-gallery__item-title">Lalbagh Botanical Masterplan</h3>
+                    <h3 class="art-gallery__item-title">Sadashivanagar Timber House</h3>
                     <p class="art-gallery__item-location">Clifton, Bengaluru, Karnataka</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
@@ -844,15 +843,15 @@
               </div>
             </div>
 
-            <!-- Item 9: Lodhi Heritage Courtyard Almshouse -->
+            <!-- Item 9: Panchsheel Heritage Restoration -->
             <div class="art-gallery__item" data-category="residential">
               <div class="art-gallery__thumb">
-                <img src="assets/img/projects/appleby-blue.jpg" alt="Lodhi Heritage Courtyard - Community Garden Courtyard" loading="lazy">
+                <img src="assets/img/projects/appleby-blue.jpg" alt="Panchsheel Heritage Restoration - Community Garden Courtyard" loading="lazy">
                 <div class="art-gallery__overlay">
                   <div class="art-gallery__meta">
                     <span class="art-gallery__cat">Community Living</span>
-                    <h3 class="art-gallery__item-title">Lodhi Heritage Courtyard Almshouse</h3>
-                    <p class="art-gallery__item-location">Lodhi Estate, New Delhi</p>
+                    <h3 class="art-gallery__item-title">Panchsheel Heritage Restoration</h3>
+                    <p class="art-gallery__item-location">Panchsheel Park, New Delhi</p>
                   </div>
                   <div class="art-gallery__zoom-icon">
                     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
@@ -1162,7 +1161,7 @@
             <!-- Slide 2: Resilient Tree Canopies & Urban Regeneration -->
             <article class="art-blog-slide" data-slide="1">
               <div class="art-blog-media-wrap">
-                <img src="assets/img/news/hillier-nurseries.jpg" alt="Specifying Resilient Native Canopies at Cubbon Park, Bengaluru" loading="lazy">
+                <img src="assets/img/news/hillier-nurseries.jpg" alt="Specifying Resilient Native Canopies at Artasian Botanical Nursery, Bangalore" loading="lazy">
                 <div class="art-blog-media__badge">
                   <span>Research &amp; Field Ecology</span>
                 </div>
@@ -1206,7 +1205,7 @@
                 <span class="art-blog-eyebrow">PUBLICATIONS &bull; REGENERATIVE DISCOURSE</span>
                 <h3 class="art-blog-headline">Humankind &amp; Nature: Insights from 'Future Flow'</h3>
                 <p class="art-blog-lead">
-                  Reflecting on 30 years of spatial innovation—from New Delhi's Lotus Sanctuary to Mumbai's coastal promenades—our latest monograph explores the deep emotional and cultural resonance between community life and living landscape superstructures.
+                  Reflecting on 30 years of spatial innovation—from Bangalore's Banyan Courtyard Residence to Mumbai's One BKC Atria and New Delhi's Lutyens Glass Conservatory—our latest monograph explores the deep emotional and cultural resonance between community life and living landscape superstructures.
                 </p>
                 <ul class="art-blog-features">
                   <li>
@@ -1293,7 +1292,7 @@
 
                 <div class="art-contact-field">
                   <label for="contact-location" class="art-contact-label">Project Location &amp; Country</label>
-                  <input type="text" id="contact-location" class="art-contact-input" placeholder="e.g. Cote d'Azur, France / Surrey, UK / Kerala, India">
+                  <input type="text" id="contact-location" class="art-contact-input" placeholder="e.g. Cote d'Azur, France / Surrey, UK / Mumbai, India">
                 </div>
 
                 <div class="art-contact-field">
